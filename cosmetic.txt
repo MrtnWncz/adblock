@@ -1,4 +1,4 @@
-------------------------------------- "11291200"
+------------------------------------- "11291300"
 ##.add-preferred-source
 ##.akw-tab-content
 ##.chat-widget
@@ -582,13 +582,6 @@ news.google.com##.Jur22e
 news.google.com##.tGUGyc
 news.google.com##.ttg1Pb
 nlm.nih.gov##.usa-banner__header
-notegpt.io##.data-\[state\=open\]\:animate-\[fade-in_200ms_ease-out\]
-notegpt.io##.divide-y
-notegpt.io##.fade-in-group2
-notegpt.io##.md\:items-end
-notegpt.io##.overflow-x-auto
-notegpt.io##.py-6
-notegpt.io##.sm\:p-6
 open.spotify.com##.paywall
 open.spotify.com##button[data-testid="open-app-button"]
 origo.hu##.app-root:first-child > app-base:last-child > main.content-wrap.content-wrap-with-breaking-block:nth-child(12) > app-sport-article-page:last-child > section.article > div.wrapper.with-aside.two-sided.narrow-wrapper > div.center:nth-child(3) > origo-newsletter-box.style-Sport:nth-child(15)
