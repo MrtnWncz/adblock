@@ -1,4 +1,4 @@
-------------------------------------- "11291300"
+------------------------------------- "11292100"
 ##.add-preferred-source
 ##.akw-tab-content
 ##.chat-widget
@@ -224,6 +224,8 @@ bloomberg.com##+js(trusted-replace-fetch-response, /.*/, {"global":{"wallConfigE
 bloomberg.com##+js(trusted-replace-fetch-response, /\"eligible\":false/, "eligible":true, gatehouse)
 book24.hu##.rb-cookiealert-cover-page
 canva.com##._1PHgrg, .FijAlA
+chatgpt.com##.xehbsku.x8hofv0.x1hzpth3.xutjtvt.x1jn8yko.x1qhwocg.x1x06009.xqkknft.x1v2ro7d.x12dqad6.x1qughib.xpqajaz.x78zum5.x1cfnd0s.x1ey2m1c.x17y0mx6.x1vjfegm.x10l6tqk
+chatgpt.com##.xwbdlkp.xgu09oh.x1uj70c0.xwyhtgf.x1g1xc8v.x1dhpsdu.x101q0ks.x14xdw8m.xxy4tj9.xo2pchb.x1ey2m1c.x67bb7w.x7sv70a.x1d5zcf2.xixxii4.x1lliihq
 community.brave.com##.banner
 community.brave.com###banner
 dailymail.co.uk##.clrd
@@ -644,6 +646,7 @@ prohardver.hu##.Grmpjtrh_g > .content-list
 prohardver.hu##.M7xMDDlhY
 prohardver.hu##.mb-0.yOCVRBw31hgr.vFvrZKto7bh
 prohardver.hu##.modal-md.modal-dialog
+prohardver.hu##.pAs8LxtyO
 prohardver.hu###notif-modal
 prohardver.hu###right
 provitamin.hu###newsletterbar
@@ -705,6 +708,7 @@ reddit.com###pdp-app-upsell-bottom-sheet
 reddit.com###pdp-seeker-mweb-return-to-results
 reddit.com###right-sidebar-contents
 reddit.com###search-hero
+reddit.com###subreddit-banner-img
 reddit.com###team-flair-selection-modal
 reddit.com##div.bottom-bar
 reddit.com##div.XPromoBottomBar.m-consolidate
@@ -950,6 +954,12 @@ x.com##.text-headline1
 x.com##[data-testid=FloatingActionButtons_Tweet_Button]
 x.com##[data-testid=super-upsell-UpsellButtonRenderProperties]
 x.com##li[data-index]:has(a[href*="twclid="])
+xhamster.com##.container-219dc
+xhamster.com##.container-80820
+xhamster.com##.earn-d16dd
+xhamster.com##.opgH-pKnLL--top
+xhamster.com##.popup-f0486
+xhamster.com##.wrapper-499a1
 yahoo.com##.app-banner
 yahoo.com###app-promo
 yahoo.com###preArticle
