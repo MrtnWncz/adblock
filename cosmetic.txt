@@ -1,4 +1,4 @@
-------------------------------------- "11281900"
+------------------------------------- "11291200"
 ##.add-preferred-source
 ##.akw-tab-content
 ##.chat-widget
@@ -150,7 +150,6 @@ arukereso.hu##.gam-top-push
 arukereso.hu##.homebanner-box
 arukereso.hu##.pepitabf2023.homebanner-box
 arukereso.hu##.pricedrop-top-banner
-arukereso.hu##.product-box, .clearfix
 arukereso.hu##.top-promo-banner
 arukereso.hu##.top-promo-banner-wrapper
 arukereso.hu##.visible
@@ -158,7 +157,6 @@ arukereso.hu###category-pricedrop
 arukereso.hu###homebanner-box
 arukereso.hu###top-promo-banner
 arukereso.hu###top-promo-banner-wrapper
-arukereso.hu##div.clearfix.product-box:nth-of-type(7)
 autofejlesztes.hu##.gmt_google_consent_container
 autofejlesztes.hu##+js(noblock, div.gmt_google_consent_container)
 autofejlesztes.hu##body > div.gmt_google_consent_container
@@ -650,6 +648,7 @@ prohardver.hu##.bg-transparent
 prohardver.hu##.fakebook
 prohardver.hu##.foot-barion
 prohardver.hu##.Grmpjtrh_g > .content-list
+prohardver.hu##.M7xMDDlhY
 prohardver.hu##.mb-0.yOCVRBw31hgr.vFvrZKto7bh
 prohardver.hu##.modal-md.modal-dialog
 prohardver.hu###notif-modal
@@ -865,6 +864,7 @@ twitterviewer.net##.h-9
 twitterviewer.net##.pwa-card
 vezess.hu###more-news
 videa.hu##.collapsed.right
+videa.hu##.content-header-mainpage-right-side-loop
 videa.hu##.content-message-outer
 videa.hu##.in-list.loading.videa-loop-container
 videa.hu##.player-page-recommended-news
