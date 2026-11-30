@@ -1,12 +1,7 @@
-------------------------------------- "11292100"
+------------------------------------- "11301600"
 ##.add-preferred-source
 ##.akw-tab-content
 ##.chat-widget
-##.div.animated.fadeIn.fixed.z-50.w-full.min-\[450px\]\:w-\[400px\].h-\[250px\].bg-white.shadow-xl.outline.outline-1.outline-gray-300.bottom-0.min-\[450px\]\:bottom-3.min-\[450px\]\:right-3.overflow-hidden
-##.div.fixed.z-50.w-full.min-\[450px\]\:w-\[400px\].h-\[250px\].bg-white.shadow-xl[class*="fadeIn"]
-##.e1kowrv50.css-1phbfib-7937d88b--DivBannerContainer
-##.fb_header_box
-##.fb-hud
 ##.gmt_google_consent_container
 ##.gmtgc_block_screen
 ##.gmtgc_consent_popup
@@ -18,6 +13,7 @@
 ##.modal--overlay
 ##.nativterelo
 ##.newsletter-drawer
+##.offcanvas-backdrop
 ##.preferred-source
 ##.rb-cookiealert-cover-page
 ##.sp-pto-google-ads
@@ -28,10 +24,9 @@
 ###.StickyIconAI_StickyAIAside__kxLaT
 ###bon-loyalty-btn
 ###chat-widget
-###div.animated.fadeIn.fixed.z-50.w-full.min-\[450px\]\:w-\[400px\].h-\[250px\].bg-white.shadow-xl.outline.outline-1.outline-gray-300.bottom-0.min-\[450px\]\:bottom-3.min-\[450px\]\:right-3.overflow-hidden
-###div.fixed.z-50.w-full.min-\[450px\]\:w-\[400px\].h-\[250px\].bg-white.shadow-xl[class*="fadeIn"
 ###div.gmt_google_consent_container, div[class="gmt_google_consent_container"]
 ###div.PopupBackdrop.AgeDisclaimerPopup
+###exposeMaskOverlay
 ###fb_header_box
 ###fb_header_grey_banner_wrapper
 ###fb-hud
@@ -48,8 +43,6 @@
 ##chat-widget
 ##chat-widget.hydrated
 ##div:has-text(/(Hozzáadás preferált forrásként|Hozzáadás a kedvenc forrásokhoz|Állítsd be megbízható forrásnak!)/)
-##div.animated.fadeIn.fixed.z-50.w-full.min-\[450px\]\:w-\[400px\].h-\[250px\].bg-white.shadow-xl.outline.outline-1.outline-gray-300.bottom-0.min-\[450px\]\:bottom-3.min-\[450px\]\:right-3.overflow-hidden
-##div.fixed.z-50.w-full.min-\[450px\]\:w-\[400px\].h-\[250px\].bg-white.shadow-xl[class*="fadeIn"]
 ##div.gmt_google_consent_container
 ##div.hydrated
 ##div[class^="gmtgc_"], div[class*=" gmtgc_"]
@@ -57,13 +50,6 @@
 ##google-one-tap__container
 ##hydrated
 ##molin-shop-ai
-9gag.com##.download-app-container
-9gag.com##.inline-banner
-9gag.com##.noscroll:style(overflow: auto !important;)
-9gag.com##.post-signup-list-banner
-9gag.com##.ui-btn
-9to5mac.com##.article__youtube-video
-9to5mac.com##.featured-items
 9xbuddy.online##.border-blue-400
 9xbuddy.online##.md\:w-4\/12
 9xbuddy.online##.md\:w-8\/12
@@ -73,13 +59,6 @@
 9xbuddy.site##.md\:w-4\/12
 9xbuddy.site##.md\:w-8\/12
 9xbuddy.site##.p-4
-24.hu##._ce_measure_widget.cf.m-recommendedVideoWidget.widget
-24.hu##.-noSticky
-24.hu##.article_box_border_szponzibox
-24.hu##.d-xl-none
-24.hu##.L5Fo6c-PQbLGe
-24.hu##.o-footer__wrap
-24.hu###credential_picker_container
 444.hu##._1chu0yw10
 444.hu##._1ihsx5h0
 444.hu##._1ucnz1n0
@@ -116,24 +95,6 @@ alza.hu##swiper-container
 amazon.co.uk##.glow-toaster-slot-default
 amazon.com##.glow-toaster-slot-default
 amazon.de##.glow-toaster-slot-default
-anfieldwatch.co.uk##.anfieldwatch.card
-anfieldwatch.co.uk##.col-lg-4
-anfieldwatch.co.uk##.footer__bottom
-anfieldwatch.co.uk##.lazyloaded
-anfieldwatch.co.uk##.lazyloading
-anfieldwatch.co.uk##.my-12.store-widget
-anfieldwatch.co.uk##.player.player-container-article
-anfieldwatch.co.uk##.position-relative.container
-anfieldwatch.co.uk###articles-list
-anfieldwatch.co.uk###snack-incontent-1
-anfieldwatch.co.uk###snack-incontent-2
-anfieldwatch.co.uk###snack-incontent-3
-anfieldwatch.co.uk###snack-incontent-repeater
-anfieldwatch.co.uk###snack-top
-anfieldwatch.co.uk###snack-top-slim
-anfieldwatch.co.uk###snack-vod
-anfieldwatch.co.uk##center
-anfieldwatch.co.uk##social-media
 angol-magyar-szotar.hu###adError
 applehirek.hu##.post-single-content
 aqua.hu###mobile_app_link_offer
@@ -157,12 +118,6 @@ arukereso.hu###category-pricedrop
 arukereso.hu###homebanner-box
 arukereso.hu###top-promo-banner
 arukereso.hu###top-promo-banner-wrapper
-autofejlesztes.hu##.gmt_google_consent_container
-autofejlesztes.hu##+js(noblock, div.gmt_google_consent_container)
-autofejlesztes.hu##body > div.gmt_google_consent_container
-autofejlesztes.hu##div.gmt_google_consent_container
-autofejlesztes.hu##div.gmt_google_consent_container:nth-child(37)
-autofejlesztes.hu##div[class="gmt_google_consent_container"]
 benu.hu##.-ambanner-loaded.slick-dotted.slick-slider.slick-initialized.-dots-1.-arrows-1.-ambanner-dots.-ambanner-arrows.ambanner-slider-block
 benu.hu##.alert
 benu.hu##.alert__body
@@ -210,7 +165,6 @@ bing.com##.composer_container
 bing.com##.sacs_popup
 bing.com###sacs_win
 bintvcc.pages.dev###chatAd
-biomenu.hu###exposeMaskOverlay
 bkk.hu###infoblokk
 bkk.hu###sidebar > button.sidebar-toggle:first-child > i.bkk-icon-sidebar-open
 bloomberg.com##.floating-copy-link
@@ -260,8 +214,6 @@ disneyplus.com####.iAsmkG.sc-iNhVCk
 disneyplus.com###app_body_content > div.sc-fEUNkw.hjCJhU:last-child > div.sc-iNhVCk.iAsmkG:last-child
 docstransfer.com##div.main:first-child>div.ukraine-banner:first-child
 downdetector.com###geo-redirect-root
-dropr.co##.dropr-ad-inner
-dropr.co##.dropr-ad-rect
 duckduckgo.com##.c1GwqC__eRoEs0cLTIfL
 duckduckgo.com##.feedback-prompt
 duckduckgo.com##.footer
@@ -310,14 +262,9 @@ euronics.hu###content-before
 euronics.hu###contentAfter
 euronics.hu###newsletter-subscription-wrapper
 euronics.hu###sc__guest_newsletter_subscription
-facebook.com##.xippug5
 forums.macrumors.com##a.link--external.link:nth-of-type(6)
 futunatura.hu##.action_wrapper
-gal.hu##.offcanvas-backdrop
 galeria.totalcar.hu###hasznaltauto_iframe_wrapper
-galeriasavaria.hu##.box_wave, .box_wave_prod
-galeriasavaria.hu##.flyer_container
-galeriasavaria.hu##.noty_container
 giphy.com##.bDdZzq.Carousel-sc-1ajhmaj
 giphy.com##.bUdaVl.List-sc-webqy6
 giphy.com##.cTRcRL.MiddleHeader-sc-otryzb
@@ -359,21 +306,9 @@ google.com###credential_picker_container
 google.com###Rzn5id
 google.com###slim_appbar
 google.hu###Rzn5id
-grok.com##.bg-background
-grok.com##.bg-black\/20
-grok.com##.bg-overlay
-grok.com##.bg-surface-l2
-grok.com##.dark.cursor-pointer.border.text-white.bg-black.rounded-3xl.border-highlight.py-6.px-6.justify-between.items-start.flex-col.flex.relative.w-11\/12
-grok.com##.m-10.w-full.max-w-\[480px\].dark.relative
-grok.com##.pb-4.px-4.items-center.flex-col.-translate-y-full.w-full.flex.absolute
-grok.com##.toast
-grok.com###grok-4-promotion-dialog-content
-grok.com###grok-home-promotion-dialog-content
-grok.com##section:nth-child(4) > ol.toaster.group > li.inset-x-0.mx-auto.group.toast.bg-popover.rounded-2xl.border-0.shadow-sm.w-fit.min-w-\[200px\].left-0.right-0.sm\:mx-auto.ring-1.ring-inset.ring-input-border.p-3\.5.h-fit.gap-3
 gyakorikerdesek.hu###stialert
 gyakorikerdesek.hu###stidiv
 gymbeam.hu##.gb-notification
-hasznaltalma.hu##.banner-container
 hasznaltauto.hu##.details__reveal-primary-phone
 hasznaltauto.hu###billboard
 hasznaltauto.hu###bumper
@@ -393,8 +328,6 @@ hasznaltauto.hu###money-widget-mobile
 hasznaltauto.hu###wrap>div.container:nth-child(7)>div.adatlap:last-child>div.row>div.col-xs-28.no-print:first-child
 hasznaltauto.hu###wrap>div.container:nth-child(7)>div.site-index:last-child>div.row>div.col-xs-28:first-child
 hasznaltauto.hu###zone-container
-hazisajtkeszites.hu###fb_header_box
-hazisajtkeszites.hu##chat-widget.hydrated:last-child
 healthline.com##.myFinance-ad-unit
 healthline.com##.myFinance-widget
 healthline.com##.wp-block-healthline-jwplayer
@@ -406,23 +339,6 @@ heuristi.ca##h1
 hitslink.xyz###sticky-728x90-ad
 hoxa.hu###stialert
 hoxa.hu###stidiv
-hu.naturecan.com##div > .kl-private-reset-css-Xuajs1.needsclick
-hvg.hu##.breaking
-hvg.hu##.embedly-card-hug
-hvg.hu##.google-search-button
-hvg.hu##.m-breadcrumb
-hvg.hu##.portfolio-menu
-hvg.hu##.pt-box
-hvg.hu##.rltd_outer
-hvg.hu##.sidebar-brandlab
-hvg.hu##.slideDown
-hvg.hu###header
-hvg.hu###mobile-nav
-hvg.hu###site-toolbar
-hwsw.hu##.ab-block
-hwsw.hu##.article-info>.share-article-button.facebook-share
-hwsw.hu##.button-group>.share-article-button.facebook-share
-hwsw.hu##.gate-banner-wrap
 imgur.com##.BottomRecirc
 imgur.com##.Footer-wrapper
 imgur.com##.Gallery-Content--ad
@@ -506,7 +422,6 @@ index.hu###njs-carousel
 index.hu###overlay
 index.hu###twitter
 index.hu###welovedogzajanlo_wrapper
-itbusiness.hu##.hird-banner-mob
 jegy.mav.hu###app-header-beta-row
 jegy.mav.hu##app-header-beta-row
 jofogas.hu##.adverticum-anchor-banner
@@ -520,15 +435,8 @@ linkedin.com###compactfooter-advertising
 linkedin.com##div[class^="apptivation-promo"]
 linkedin.com##span:has-text(Promoted):upward(6)
 linkedin.com##span:has-text(Promoted):upward(11)
-listen.tidal.com###UPSELL
 m.alza.hu##.MuiDrawer-modal
 m.alza.hu##swiper-container
-m.facebook.com##.bottom
-m.facebook.com###screen-root > div.m.bg-s2 > div.m.fixed-container.bottom:nth-child(4)
-m.hvg.hu##.bxlv_container
-m.hvg.hu##.random-article-box
-m.imdb.com##.footer__app
-m.imdb.com###inlinebottom_inline_wrapper
 m.imgur.com##.GalleryInfiniteScroll > div > .GalleryHandler-postContainer + div
 m.imgur.com##.GalleryInfiniteScroll > div > div:not([class])
 m.imgur.com###app > div.App > div.App-topSidebar:nth-child(2) > div:first-child
@@ -536,7 +444,6 @@ m.imgur.com###app > div.App > div.GalleryHandler:last-child > div.FloatingOIA-co
 m.imgur.com###app > div.App > div.GalleryHandler:last-child > div.FooterOIA-container.sg_hide_element:nth-child(3)
 m.imgur.com###app > div.App > div.GalleryHandler:last-child > div.SeeImgurOIA-container.SeeImgurOIA-container-visible:nth-child(4)
 m.imgur.com###app > div.App > div.GalleryHandler:last-child > div.SeeImgurOIA-overlay.SeeImgurOIA-overlay-visible:nth-child(3)
-m.soundcloud.com##a[data-testid="open-in-app-link"]
 m.youtube.com##.consent-bump-v2-lightbox
 m.youtube.com##.feed-nudge-content-wrapper
 m.youtube.com##ytd-feed-nudge-renderer.ytd-item-section-renderer.style-scope
@@ -569,8 +476,6 @@ mobilarena.hu##.foot-barion
 mobilarena.hu##.modal-md.modal-dialog
 mobilarena.hu###notif-modal
 mobilarena.hu###right
-mrmez.hu###elementor-popup-modal-101287 > div.dialog-widget-content.dialog-lightbox-widget-content.animated
-mrmez.hu###elementor-popup-modal-101287 > div.dialog-widget-content.dialog-lightbox-widget-content.animated > div.dialog-message.dialog-lightbox-message:nth-child(2) > div.elementor.elementor-101287.elementor-location-popup > div.elementor-inner > div.elementor-section-wrap > section.elementor-element.elementor-element-4b78e24.elementor-section-boxed.elementor-section-height-default.elementor-section.elementor-top-section > div.elementor-container.elementor-column-gap-default > div.elementor-row > div.elementor-element.elementor-element-9f2070d.elementor-column.elementor-col-100.elementor-top-column > div.elementor-column-wrap.elementor-element-populated > div.elementor-widget-wrap > div.elementor-element.elementor-element-db10521.elementor-widget.elementor-widget-image > div.elementor-widget-container > div.elementor-image > a > img.attachment-large.size-large
 ncbi.nlm.nih.gov##.pmc-alerts
 ncbi.nlm.nih.gov##.pmc-article__disclaimer
 ncbi.nlm.nih.gov##.pmc-page-banner
@@ -584,61 +489,16 @@ news.google.com##.Jur22e
 news.google.com##.tGUGyc
 news.google.com##.ttg1Pb
 nlm.nih.gov##.usa-banner__header
-open.spotify.com##.paywall
-open.spotify.com##button[data-testid="open-app-button"]
-origo.hu##.app-root:first-child > app-base:last-child > main.content-wrap.content-wrap-with-breaking-block:nth-child(12) > app-sport-article-page:last-child > section.article > div.wrapper.with-aside.two-sided.narrow-wrapper > div.center:nth-child(3) > origo-newsletter-box.style-Sport:nth-child(15)
-origo.hu##.blue
-origo.hu##.content-type-newsletter-block
-origo.hu##.content-type-social-media
-origo.hu##.external-recommendations
-origo.hu##.first
-origo.hu##.google-news
-origo.hu##.google-news-text
-origo.hu##.mobile
-origo.hu##.mwf-portfolio-categories
-origo.hu##.nativterelo
-origo.hu##.newsletter-wrapper
-origo.hu##.origo-newsletter-box
-origo.hu##.portfolio-link-list
-origo.hu##.services-box
-origo.hu##.style-bors
-origo.hu##.style-FeaturedTopImgTagSmallTitleLead
-origo.hu##.style-life
-origo.hu##.style-nemzetisport
-origo.hu##.style-OrigoBlue
-origo.hu##.style-ripost
-origo.hu##.style-tenyek
-origo.hu##.style-travelo
-origo.hu##.with-double-breaking-strip
-origo.hu###app-root:first-child > app-base:last-child > main.content-wrap.content-wrap-with-breaking-block:nth-child(12) > app-sport-article-page:last-child > section.article > div.wrapper.with-aside.two-sided.narrow-wrapper > div.center:nth-child(3) > origo-newsletter-box.style-Sport:nth-child(15)
-origo.hu###origo-newsletter-box
-origo.hu##app-root:first-child > app-base:last-child > main.content-wrap.content-wrap-with-breaking-block:nth-child(12) > app-sport-article-page:last-child > section.article > div.wrapper.with-aside.two-sided.narrow-wrapper > aside:last-child
-origo.hu##app-root:first-child > app-base:last-child > main.content-wrap.content-wrap-with-breaking-block:nth-child(12) > app-sport-article-page:last-child > section.article > div.wrapper.with-aside.two-sided.narrow-wrapper > div.center:nth-child(3) > origo-newsletter-box.style-Sport:nth-child(15)
-origo.hu##app-root:first-child > app-base:last-child > main.content-wrap.content-wrap-with-breaking-block:nth-child(13) > app-sport-article-page:last-child > section.article > div.wrapper.with-aside.two-sided.narrow-wrapper > aside:last-child > app-sidebar:last-child > div.sidebar-main
-origo.hu##app-root:first-child > app-base:last-child > main.content-wrap.content-wrap-with-breaking-block:nth-child(13) > app-sport-article-page:last-child > section.article > div.wrapper.with-aside.two-sided.narrow-wrapper > div.center:nth-child(3) > origo-newsletter-box.style-Sport:nth-child(13)
-origo.hu##app-root:first-child > app-base:last-child > main.content-wrap.content-wrap-with-breaking-block:nth-child(13) > app-sport-article-page:last-child > section.article > div.wrapper.with-aside.two-sided.narrow-wrapper > div.center:nth-child(3) > origo-newsletter-box.style-Sport:nth-child(15)
-origo.hu##app-root:first-child > app-base:last-child > main.content-wrap.content-wrap-with-breaking-block:nth-child(13) > app-sport-article-page:last-child > section.article > div.wrapper.with-aside.two-sided.narrow-wrapper > div.center:nth-child(3) > origo-newsletter-box.style-Sport:nth-child(18)
-origo.hu##app-root:first-child > app-base:last-child > main.content-wrap.content-wrap-with-breaking-block:nth-child(13) > app-sport-article-page:last-child > section.article > div.wrapper.with-aside.two-sided.narrow-wrapper > div.center:nth-child(3) > origo-newsletter-box.style-Sport:nth-child(19)
-origo.hu##app-root:first-child > app-base:last-child > main.content-wrap.content-wrap-with-breaking-block:nth-child(13) > app-sport-article-page:last-child > section.article > div.wrapper.with-aside.two-sided.narrow-wrapper > div.center:nth-child(3) > origosport-wysiwyg-box:nth-child(5) > div.block-content:nth-child(2) > ul:last-child
-origo.hu##kesma-mediaworks-footer-compact
-origo.hu##kesma-sponsored-box
-origo.hu##origo-articles-related-content
-origo.hu##origo-most-read
-origo.hu##origo-newsletter-box
 pastedownload.com/###pdq-main-dialog
 pastedownload.com##.fc-dialog-overlay
 pastedownload.com###sectionsNav
 paypal.com###PPAppDownloadBannerContainer
-pcforum.hu###subscribebar
-perplexity.ai###root > div.isolate:last-child > div.bg-base\/95.h-headerHeight.pointer-events-none.inset-x-0.top-0.backdrop-blur-md.duration-150.fixed.z-\[2\]:first-child > div.h-headerHeight.flex.flex-col > div.gap-x-md.px-md.py-sm.flex.h-full.items-center.justify-between > div.gap-x-sm.pointer-events-auto.relative.flex.items-center:last-child > div.animate-in.fade-in.duration-300:last-child
-perplexity.ai##div:nth-child(12) > div
-perplexity.ai##div:nth-child(13)
-perplexity.ai##div.flex.flex-col.justify-center.md\\:pt-1g.md\\:pb-1g
-perplexity.ai##h1:contains("One verified answer to any question")
 pmc.ncbi.nlm.nih.gov##.ncbi-alerts
 pmc.ncbi.nlm.nih.gov##.pmc-journal-banner
 pmc.ncbi.nlm.nih.gov##.pmc-layout__disclaimer
 pmc.ncbi.nlm.nih.gov##section.usa-banner:nth-child(2)
+prohardver.hu.foot-barion
+prohardver.hu.modal-md.modal-dialog
 prohardver.hu##.bg-transparent
 prohardver.hu##.fakebook
 prohardver.hu##.foot-barion
@@ -652,11 +512,6 @@ prohardver.hu###right
 provitamin.hu###newsletterbar
 pubmed.ncbi.nlm.nih.gov##.ncbi-alert__info-outer
 pubmed.ncbi.nlm.nih.gov##.usa-banner
-quora.com##.false.q-box
-quora.com##.qu-bg--blue
-quora.com##.qu-bg--poe_primary_purple:has-text(Ask AI bots any question on Poe, a free app by Quora)
-quora.com##button[type="button"]:has-text(Open in App)
-quora.com##div#credential_picker_container
 reddit.com##.active.xpromopopup
 reddit.com##.adlinkbar
 reddit.com##.amp.snackbar
@@ -764,12 +619,6 @@ startpage.com##.support-banner
 startpage.com###marketing-tag-container
 startpage.com###serp-toast-container
 streamin.me##.listvid
-suzukiblog.hu##.bannercsik
-suzukiblog.hu##.car-sidebar-right
-suzukiblog.hu##.div.bannercsik
-suzukiblog.hu##.imgshadow
-suzukiblog.hu##.share
-suzukiblog.hu##div.bannercsik
 techwok.hu##.jeg_authorbox
 techwok.hu##.jnews_inline_related_post_wrapper
 techwok.hu##.jnews_module_287_2_69b92df78b07e
@@ -828,8 +677,6 @@ telex.hu###donate-navigation-right
 telex.hu###donate-navigation-right-link
 telex.hu###modal--threat
 telex.hu###remp-banner-2ef17474-d904-4e48-bd05-fb04a0ce44a6>.html-preview-text
-temu.com##.container-1IdA5
-temu.com###container-1IdA5
 tenor.com##.FeaturedPage
 tenor.com##.itemList.carousel-container
 tenor.com##.items.Carousel
@@ -847,7 +694,6 @@ thetimes.com##footer.GlobalFooter:nth-child(11)
 theverge.com##._1o7ma3q5
 theverge.com##.m-privacy-consent
 theverge.com###privacy-consent
-threads.com##.x1mk1bxn
 totalcar.hu##.car-suggester
 totalcar.hu##.cikk-bottom-box.social-stripe>.index-social-box
 totalcar.hu###car-suggester
@@ -855,10 +701,6 @@ transfermarkt.com##.fav-voting
 transfermarkt.com##.sorare-banner
 transfermarkt.com##a.db.mt10[href][target][onclick] > img[loading][src][width][height][alt]
 transfermarkt.com##tm-voting
-tumblr.com##.Lq1wm
-twitter.com##div[class="css-1dbjc4n r-1iusvr4 r-16y2uox r-97wbjc"]
-twitterviewer.net##.h-9
-twitterviewer.net##.pwa-card
 vezess.hu###more-news
 videa.hu##.collapsed.right
 videa.hu##.content-header-mainpage-right-side-loop
@@ -869,14 +711,6 @@ videa.hu##.side-menu
 videa.hu##.videa-message-panel
 videa.hu###notification-bar
 videakid.hu###notification-bar
-vitaminbolt.net##molin-shop-ai
-vitaminnagyker.hu###fb_content_box
-vitaminnagyker.hu###fb_header_box
-vitaminnagyker.hu###fb_header_cert_box
-vitaminnagyker.hu###fb_minim_content
-vitaminnagyker.hu###fogyaszto
-vitaminnagyker.hu###hud
-vitaminnagyker.hu###top-bar
 wikipedia.org##.cdx-message
 wikipedia.org##.cdx-message--notice
 wikipedia.org##.cnotice
