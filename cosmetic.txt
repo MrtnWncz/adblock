@@ -1,4 +1,4 @@
-------------------------------------- "12011900"
+------------------------------------- "12012000"
 ##.add-preferred-source
 ##.akw-tab-content
 ##.chat-widget
@@ -702,7 +702,9 @@ transfermarkt.com##.sorare-banner
 transfermarkt.com##a.db.mt10[href][target][onclick] > img[loading][src][width][height][alt]
 transfermarkt.com##tm-voting
 vezess.hu###more-news
+videa.hu##.content-message-outer
 videa.hu##.player-page-recommended-news
+videa.hu##videa-message-panel
 wikipedia.org##.cdx-message
 wikipedia.org##.cdx-message--notice
 wikipedia.org##.cnotice
