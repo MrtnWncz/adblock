@@ -1,4 +1,4 @@
-------------------------------------- "12012000"
+------------------------------------- "12032000"
 ##.add-preferred-source
 ##.akw-tab-content
 ##.chat-widget
@@ -85,13 +85,6 @@
 444.hu###section
 444.hu##div.ta3a4c6t.ta3a4cym.ta3a4cvq.ta3a4cux.ta3a4crg.ta3a4cqn.tzf76g0:nth-of-type(1)
 444.hu##section
-alza.hu##.brandingEars-alz-1, .brandingEars-alz-2
-alza.hu##.brandingEars-alz-1, .brandingEars-alz-3
-alza.hu##.pcConfigurator-alz-11
-alza.hu###alza-dialog-shadow
-alza.hu###slideout-dialog
-alza.hu##alza-jarvis
-alza.hu##swiper-container
 amazon.co.uk##.glow-toaster-slot-default
 amazon.com##.glow-toaster-slot-default
 amazon.de##.glow-toaster-slot-default
