@@ -1,4 +1,4 @@
-------------------------------------- "11211200"
+------------------------------------- "12041600"
 0.0.0.0 00.audio-ak.cdn.spotify.com
 0.0.0.0 00.video-ak.cdn.spotify.com
 0.0.0.0 01.audio-ak.cdn.spotify.com
@@ -1017,6 +1017,7 @@
 0.0.0.0 lysandra.ash.spotify.com
 0.0.0.0 lysandra.ash1.spotify.com
 0.0.0.0 m.admob.com
+0.0.0.0 m.doubleclick.net
 0.0.0.0 ma.tune.com
 0.0.0.0 mads-eu.amazon.com
 0.0.0.0 mail.spotify.com
@@ -1027,6 +1028,7 @@
 0.0.0.0 media-router-flurry7.prod.media.wg1.b.yahoo.com
 0.0.0.0 media.admob.com
 0.0.0.0 media.net
+0.0.0.0 mediavisor.doubleclick.net
 0.0.0.0 merch-img.scdn.co
 0.0.0.0 messenger-webhook.spotify.com
 0.0.0.0 messenger-webview.scdn.co
