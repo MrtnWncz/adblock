@@ -1,4 +1,4 @@
-------------------------------------- "12051800"
+------------------------------------- "12051900"
 ##.add-preferred-source
 ##.akw-tab-content
 ##.chat-widget
@@ -18,7 +18,6 @@
 ##.rb-cookiealert-cover-page
 ##.sp-pto-google-ads
 ##.sp-pto-mb-div
-##[class*="hud"]
 ###.kl-private-reset-css-Xuajs1.needsclick
 ###.nativterelo
 ###.StickyIconAI_StickyAIAside__kxLaT
@@ -766,8 +765,6 @@ x-video.tube##.vote-block
 x-video.tube##.xv-topbar-flare-final
 x-video.tube###list_models_left_column
 x-video.tube###list_models_right_column
-x.com##.row-start-1
-x.com##.shadow-popup
 xhamster.com##.container-219dc
 xhamster.com##.container-80820
 xhamster.com##.earn-d16dd
