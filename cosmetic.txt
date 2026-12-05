@@ -1,4 +1,4 @@
-------------------------------------- "12032000"
+------------------------------------- "12051000"
 ##.add-preferred-source
 ##.akw-tab-content
 ##.chat-widget
@@ -83,6 +83,7 @@
 444.hu###ap-top
 444.hu###ember4
 444.hu###section
+444.hu##div:last-child > div._1h42n5k0:last-child > div._157l1b32._157l1b30._1mnnin1i.g3u1lp7e.g3u1lpcg._157l1b31._1h42n5k2._1h42n5k1._1mnnin114
 444.hu##div.ta3a4c6t.ta3a4cym.ta3a4cvq.ta3a4cux.ta3a4crg.ta3a4cqn.tzf76g0:nth-of-type(1)
 444.hu##section
 amazon.co.uk##.glow-toaster-slot-default
@@ -781,11 +782,6 @@ xhamster.com##.earn-d16dd
 xhamster.com##.opgH-pKnLL--top
 xhamster.com##.popup-f0486
 xhamster.com##.wrapper-499a1
-yahoo.com##.app-banner
-yahoo.com###app-promo
-yahoo.com###preArticle
-yahoo.com##div[class*="consent"]
-yahoo.com#$#body { overflow: auto !important; }
 yiya.hu##.cookie_footer
 youtube.com##.consent-bump-v2-lightbox
 youtube.com##.feed-nudge-content-wrapper
