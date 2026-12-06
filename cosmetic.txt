@@ -1,4 +1,4 @@
-------------------------------------- "12051900"
+------------------------------------- "12061900"
 ##.add-preferred-source
 ##.akw-tab-content
 ##.chat-widget
@@ -49,6 +49,7 @@
 ##google-one-tap__container
 ##hydrated
 ##molin-shop-ai
+||sorozat.cc/images/ads/mimik-akciohos-300x250.jpg$image
 9xbuddy.online##.border-blue-400
 9xbuddy.online##.md\:w-4\/12
 9xbuddy.online##.md\:w-8\/12
@@ -678,6 +679,7 @@ tenor.com##.LanguageBanner.Banner
 tenor.com##.search>div:nth-of-type(1)
 tenor.com##.search>div>.section-header-row
 tenor.com##.UpsellPill
+theguardian.com##.maybe-later.dcr-1inzivq
 thetimes.com###footer-container>div.css-1sfitz4>div.css-667jh4
 thetimes.com###new-nav>div.css-rgzt88:nth-child(2)>div.css-1064i58:last-child>div.css-vsx5i0:first-child
 thetimes.com###new-nav>div.css-rgzt88:nth-child(2)>div.css-gxt15o:last-child>div.css-vsx5i0:first-child
