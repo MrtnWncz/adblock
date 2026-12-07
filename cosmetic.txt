@@ -1,4 +1,4 @@
-------------------------------------- "12061900"
+------------------------------------- "12071700"
 ##.add-preferred-source
 ##.akw-tab-content
 ##.chat-widget
@@ -83,6 +83,7 @@
 444.hu###ap-top
 444.hu###ember4
 444.hu###section
+444.hu##div:first-child > div._1h42n5k0:last-child
 444.hu##div:last-child > div._1h42n5k0:last-child > div._157l1b32._157l1b30._1mnnin1i.g3u1lp7e.g3u1lpcg._157l1b31._1h42n5k2._1h42n5k1._1mnnin114
 444.hu##div.ta3a4c6t.ta3a4cym.ta3a4cvq.ta3a4cux.ta3a4crg.ta3a4cqn.tzf76g0:nth-of-type(1)
 444.hu##section
