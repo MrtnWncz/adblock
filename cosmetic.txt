@@ -1,4 +1,4 @@
-------------------------------------- "12071700"
+------------------------------------- "12071900"
 ##.add-preferred-source
 ##.akw-tab-content
 ##.chat-widget
@@ -760,6 +760,7 @@ www.nytimes.com###ta-bar-one
 www.nytimes.com##div[data-test-id="RecommendedNewsletter"]
 www.nytimes.com##div[data-testid="expanded-dock"]
 www.nytimes.com##div[data-testid="inline-message"]
+www.theguardian.com##.maybe-later.dcr-1wdn8wq
 x-video.tube##.clkbat-wraper
 x-video.tube##.info-bar__buttons
 x-video.tube##.telegram-chat
