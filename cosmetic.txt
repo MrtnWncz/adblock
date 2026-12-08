@@ -1,4 +1,4 @@
-------------------------------------- "12071900"
+------------------------------------- "12081900"
 ##.add-preferred-source
 ##.akw-tab-content
 ##.chat-widget
@@ -769,6 +769,10 @@ x-video.tube##.vote-block
 x-video.tube##.xv-topbar-flare-final
 x-video.tube###list_models_left_column
 x-video.tube###list_models_right_column
+x.com##li > div[data-href]:has(a.x-link:has-text(/^Ad$/))
+x.com##li[data-index]:has(.x-link + button [href="#icon-more-dots-hor"])
+x.com##li[data-index]:has(a[href*="twclid="])
+x.com##li[data-index]:has(a[target="_blank"][href*="twclid="])
 xhamster.com##.container-219dc
 xhamster.com##.container-80820
 xhamster.com##.earn-d16dd
