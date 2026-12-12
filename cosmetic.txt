@@ -1,4 +1,4 @@
-------------------------------------- "12111900"
+------------------------------------- "12121000"
 ##.add-preferred-source
 ##.akw-tab-content
 ##.chat-widget
@@ -87,6 +87,7 @@
 444.hu##div:last-child > div._1h42n5k0:last-child > div._157l1b32._157l1b30._1mnnin1i.g3u1lp7e.g3u1lpcg._157l1b31._1h42n5k2._1h42n5k1._1mnnin114
 444.hu##div.ta3a4c6t.ta3a4cym.ta3a4cvq.ta3a4cux.ta3a4crg.ta3a4cqn.tzf76g0:nth-of-type(1)
 444.hu##section
+allegro.hu##.mpof_z0.m7er_k4.munh_56.m3h2_56.mp4t_0.mryx_0._07c15_RsjMe.tile-image.lazyloaded
 amazon.co.uk##.glow-toaster-slot-default
 amazon.com##.glow-toaster-slot-default
 amazon.de##.glow-toaster-slot-default
