@@ -1,4 +1,4 @@
-------------------------------------- "12121000"
+------------------------------------- "12_13_1900"
 ##.add-preferred-source
 ##.akw-tab-content
 ##.chat-widget
@@ -599,6 +599,7 @@ soccertvhd.com##.animate__animated
 soccertvhd.com###\30 x31df77
 soccertvhd.com###\30 x31dfa1
 soccertvhd.com###\30 x307f87
+sorozat.cc###push-popup
 speedtest.net##.max-w-\[360px\]
 speedtest.net##.max-w-\[480px\]
 speedtest.net##.MuiModal-root
