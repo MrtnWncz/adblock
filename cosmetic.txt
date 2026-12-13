@@ -1,4 +1,4 @@
-------------------------------------- "12_13_1900"
+------------------------------------- "12_13_2000"
 ##.add-preferred-source
 ##.akw-tab-content
 ##.chat-widget
@@ -702,6 +702,8 @@ transfermarkt.com##tm-voting
 vezess.hu###more-news
 videa.hu##.content-message-outer
 videa.hu##.player-page-recommended-news
+videa.hu##.side-menu-inner
+videa.hu###side-menu
 videa.hu##videa-message-panel
 wikipedia.org##.cdx-message
 wikipedia.org##.cdx-message--notice
@@ -762,6 +764,9 @@ www.nytimes.com###ta-bar-one
 www.nytimes.com##div[data-test-id="RecommendedNewsletter"]
 www.nytimes.com##div[data-testid="expanded-dock"]
 www.nytimes.com##div[data-testid="inline-message"]
+www.temu.com##._1eHrsim6
+www.temu.com##._2pGtUtXy
+www.temu.com##._33LMUpZn
 www.temu.com##._33LMUpZn.O2CLuy7l
 www.theguardian.com##.maybe-later.dcr-1wdn8wq
 www.theguardian.com##.maybe-later.dcr-jxh2eq
