@@ -1,11 +1,5 @@
-------------------------------------- "12_16_15"
+------------------------------------- "12_16_17"
 
-www.google.com#?#div:-abp-has( > div > div > div > h4:-abp-contains(People also search for))
-www.google.com#?#div:-abp-has( > div > div > div > div > h2:-abp-contains(People also ask))
-www.google.com#?#div:-abp-has( > div> div > div > div > div > h3 > span:-abp-contains(Related searches))
-www.google.com#?#div:-abp-has( > div > div > div > div > h2:-abp-contains(Featured snippet from the web))
-
-!||nytimes.com/lire_ui/
 @@||experience.tinypass.com/xbuilder/$script,3p
 @@||piano.io/api/tinypass.min.js$script,domain=brusselstimes.com
 /amp-access-$script,domain=~dictionary.cambridge.org
@@ -91,6 +85,11 @@ www.google.com#?#div:-abp-has( > div > div > div > div > h2:-abp-contains(Featur
 ||taboola.com^$third-party
 ||tinypass.com^$third-party
 ||wallkit.net^$third-party
+||www.nytimes.com/lire_ui/
+||www.nytimes.com/svc/nyt/data-layer
+||www.nytimes.com/unified_lire/
+||www.nytimes.com^*/metered_assets/
+||www.nytimes.com^*/metered_assets$script
 ||yourbow.com^$3p
 ||zephr.com^$third-party
 9xbuddy.online##.border-blue-400
@@ -786,6 +785,14 @@ wsj.com##.css-gykdi7-LoginButtonsWrapper-LoginButtonsWrapper-LoginButtonsWrapper
 wsj.com##.css-vkkgu1-CustomerNavWrapper, .e1mkna770
 wsj.com##.nav-hat
 wsj.com##nav-hat
+www.google.com#?#div:-abp-has( > div > div > div > div > h2:-abp-contains(Featured snippet from the web))
+www.google.com#?#div:-abp-has( > div > div > div > div > h2:-abp-contains(People also ask))
+www.google.com#?#div:-abp-has( > div > div > div > h4:-abp-contains(People also search for))
+www.google.com#?#div:-abp-has( > div> div > div > div > div > h3 > span:-abp-contains(Related searches))
+www.google.com#?#div:has(> div > div > div > div > div > h3 > span:contains(Related searches))
+www.google.com#?#div:has(> div > div > div > div > h2:contains(Featured snippet from the web))
+www.google.com#?#div:has(> div > div > div > div > h2:contains(People also ask))
+www.google.com#?#div:has(> div > div > div > h4:contains(People also search for))
 www.nytimes.com,www.theathletic.com#?#div[class*="backdrop"], div[class*="overlay"], div[class*="modal"]:has-text(/Log in or create a free account/i)
 www.nytimes.com,www.theathletic.com#?#div[class*="backdrop"]:has-text(/Log in or create a free account/i), div[class*="overlay"]:has-text(/Log in or create a free account/i), div[class*="modal"]:has-text(/Log in or create a free account/i)
 www.nytimes.com,www.theathletic.com#?#div[role="dialog"]:has-text(/Log in or create a free account/i)
