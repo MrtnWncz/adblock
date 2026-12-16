@@ -1,4 +1,4 @@
-------------------------------------- "12_16_17"
+------------------------------------- "12_16_18"
 
 @@||experience.tinypass.com/xbuilder/$script,3p
 @@||piano.io/api/tinypass.min.js$script,domain=brusselstimes.com
@@ -90,6 +90,7 @@
 ||www.nytimes.com/unified_lire/
 ||www.nytimes.com^*/metered_assets/
 ||www.nytimes.com^*/metered_assets$script
+||www.nytimes.com^$xmlhttprequest
 ||yourbow.com^$3p
 ||zephr.com^$third-party
 9xbuddy.online##.border-blue-400
@@ -530,14 +531,19 @@ news.google.com##.Jur22e
 news.google.com##.tGUGyc
 news.google.com##.ttg1Pb
 nlm.nih.gov##.usa-banner__header
+nytimes.com##.css-1iyvej0 > .css-16g9egj > .css-1obgmli
+nytimes.com##.css-121kum4
 nytimes.com##.gdpr
 nytimes.com##.magnoliaDock
 nytimes.com##[id*="story-ad-"][id*="wrapper"]
 nytimes.com###credential_picker_container
+nytimes.com###gateway-content
 nytimes.com##+js(no-fetch-if, headers:x-nyt-entitlements)
+nytimes.com##div :style(background-image: none !important)
 nytimes.com##div[data-test-id="RecommendedNewsletter"]
 nytimes.com##div[data-testid="expanded-dock"]
 nytimes.com##div[data-testid="inline-message"]
+nytimes.com#$#div * { background-image: none !important; }
 pastedownload.com/###pdq-main-dialog
 pastedownload.com##.fc-dialog-overlay
 pastedownload.com###sectionsNav
@@ -806,6 +812,8 @@ www.nytimes.com##.ActionBanner_visible__KvvMV
 www.nytimes.com##.Container_container__E6LlX.Container_default-padding__NDTf_.Content_PuzzleModule__4X_5F
 www.nytimes.com##.Content_PuzzleContainer
 www.nytimes.com##.Content_PuzzleContainer__vbWx6.Grid_xsNumber12__7AIjd.Grid_justifyContent-flex-start__c8ll5.Grid_alignItems-stretch__tvoyw.Grid_container__nUoFL
+www.nytimes.com##.css-1iyvej0 > .css-16g9egj > .css-1obgmli
+www.nytimes.com##.css-121kum4
 www.nytimes.com##.css-npzzu1
 www.nytimes.com##.DesktopNav_SecondaryNavItemsContainer__Zj1kC > [href="https://www.nytimes.com/athletic/daily-play/"]
 www.nytimes.com##.Footer_Footer
@@ -821,12 +829,14 @@ www.nytimes.com##[id*="story-ad-"][id*="wrapper"]
 www.nytimes.com###article-pickem
 www.nytimes.com###athletic-welcome-ad
 www.nytimes.com###credential_picker_container
+www.nytimes.com###gateway-content
 www.nytimes.com###stacked-recommendations-root
 www.nytimes.com###ta-bar-one
 www.nytimes.com##+js(no-fetch-if, headers:x-nyt-entitlements)
 www.nytimes.com##div[data-test-id="RecommendedNewsletter"]
 www.nytimes.com##div[data-testid="expanded-dock"]
 www.nytimes.com##div[data-testid="inline-message"]
+www.nytimes.com#$#div * { background-image: none !important; }
 www.reddit.com##[bundlename*="xpromo"]
 www.reddit.com##[class*="xpromo"]
 www.reddit.com##[id*="xpromo"]
