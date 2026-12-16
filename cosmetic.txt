@@ -1,4 +1,4 @@
-------------------------------------- "12_15_12h"
+------------------------------------- "12_16_11"
 ##.add-preferred-source
 ##.akw-tab-content
 ##.chat-widget
@@ -489,6 +489,7 @@ pastedownload.com/###pdq-main-dialog
 pastedownload.com##.fc-dialog-overlay
 pastedownload.com###sectionsNav
 paypal.com###PPAppDownloadBannerContainer
+piefed.social##.alert
 pmc.ncbi.nlm.nih.gov##.ncbi-alerts
 pmc.ncbi.nlm.nih.gov##.pmc-journal-banner
 pmc.ncbi.nlm.nih.gov##.pmc-layout__disclaimer
