@@ -1,4 +1,4 @@
-------------------------------------- "12_16_11"
+------------------------------------- "12_16_12"
 ##.add-preferred-source
 ##.akw-tab-content
 ##.chat-widget
@@ -765,6 +765,12 @@ www.nytimes.com###ta-bar-one
 www.nytimes.com##div[data-test-id="RecommendedNewsletter"]
 www.nytimes.com##div[data-testid="expanded-dock"]
 www.nytimes.com##div[data-testid="inline-message"]
+www.reddit.com##[bundlename*="xpromo"]
+www.reddit.com##[class*="xpromo"]
+www.reddit.com##[id*="xpromo"]
+www.reddit.com##a[href*="app.adjust.com"]
+www.reddit.com##shreddit-app-header [slot="action"]
+www.reddit.com##shreddit-async-loader[bundlename="bottom_bar_xpromo"]
 www.temu.com##._1eHrsim6
 www.temu.com##._2pGtUtXy
 www.temu.com##._33LMUpZn
