@@ -1,4 +1,9 @@
-------------------------------------- "12_16_14"
+------------------------------------- "12_16_15"
+
+www.google.com#?#div:-abp-has( > div > div > div > h4:-abp-contains(People also search for))
+www.google.com#?#div:-abp-has( > div > div > div > div > h2:-abp-contains(People also ask))
+www.google.com#?#div:-abp-has( > div> div > div > div > div > h3 > span:-abp-contains(Related searches))
+www.google.com#?#div:-abp-has( > div > div > div > div > h2:-abp-contains(Featured snippet from the web))
 
 !||nytimes.com/lire_ui/
 @@||experience.tinypass.com/xbuilder/$script,3p
