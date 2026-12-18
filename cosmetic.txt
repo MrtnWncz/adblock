@@ -1,4 +1,4 @@
-------------------------------------- "12_16_18"
+------------------------------------- "12_18_10"
 
 @@||experience.tinypass.com/xbuilder/$script,3p
 @@||piano.io/api/tinypass.min.js$script,domain=brusselstimes.com
@@ -754,6 +754,7 @@ theverge.com##.m-privacy-consent
 theverge.com###privacy-consent
 totalcar.hu##.car-suggester
 totalcar.hu##.cikk-bottom-box.social-stripe>.index-social-box
+totalcar.hu##.mobile-sticky-zero-margin
 totalcar.hu###car-suggester
 transfermarkt.com##.fav-voting
 transfermarkt.com##.sorare-banner
