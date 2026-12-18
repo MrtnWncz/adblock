@@ -1,4 +1,4 @@
-------------------------------------- "12_18_10"
+------------------------------------- "12_18_13"
 
 @@||experience.tinypass.com/xbuilder/$script,3p
 @@||piano.io/api/tinypass.min.js$script,domain=brusselstimes.com
@@ -256,6 +256,7 @@ downdetector.com###geo-redirect-root
 duckduckgo.com##.c1GwqC__eRoEs0cLTIfL
 duckduckgo.com##.feedback-prompt
 duckduckgo.com##.footer
+duckduckgo.com##.header__logo-wordmark
 duckduckgo.com##.homepage-cta-section_scrollCta__HuSCL
 duckduckgo.com##.js-feedback-btn-wrap
 duckduckgo.com##.mobile-homepage_atbBadge__wquuL
