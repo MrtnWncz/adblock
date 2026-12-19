@@ -1,4 +1,4 @@
-------------------------------------- "12_18_13"
+------------------------------------- "12_19_19"
 
 @@||experience.tinypass.com/xbuilder/$script,3p
 @@||piano.io/api/tinypass.min.js$script,domain=brusselstimes.com
@@ -665,6 +665,7 @@ speedtest.net##.max-w-\[360px\]
 speedtest.net##.max-w-\[480px\]
 speedtest.net##.MuiModal-root
 sport-arab.space###kk-sticky-ad
+sportsbite.org##.flex.flex-col.gap-0\.5
 stackoverflow.com##.js-consent-banner
 startpage.com##.css-1w29nbo.privacy-extension-and-app-widget
 startpage.com##.css-11ckc7m.privacy-extension-and-app-widget
